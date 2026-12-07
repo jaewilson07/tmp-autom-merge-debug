@@ -1,5 +1,6 @@
 name: Test auto-merge
 on:
+  push:
   pull_request_target:
     types: [labeled]
 permissions:
