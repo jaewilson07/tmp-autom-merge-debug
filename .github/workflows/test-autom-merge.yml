@@ -15,6 +15,3 @@ jobs:
       runs-on: '"ubuntu-latest"'
       app-token: true
       secret-source: github
-    secrets:
-      AUTOMERGE_APP_ID: ${{ secrets.AUTOMERGE_APP_ID }}
-      AUTOMERGE_APP_PRIVATE_KEY: ${{ secrets.AUTOMERGE_APP_PRIVATE_KEY }}
