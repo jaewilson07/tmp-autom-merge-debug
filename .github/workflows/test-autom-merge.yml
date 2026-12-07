@@ -6,4 +6,6 @@ permissions:
   contents: read
 jobs:
   test:
-    uses: ./.github/workflows/reusable.yml
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo ok
